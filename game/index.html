@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN DRIFT — pilot the Kestrel through the void</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #05030f;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #f4f2ff;
+  }
+  #stage {
+    position: relative;
+    width: 960px;
+    max-width: 100vw;
+    line-height: 0;
+  }
+  canvas {
+    display: block;
+    width: 960px;
+    max-width: 100vw;
+    height: auto;
+    background: #0a0626;
+    border: 1px solid #241a5e;
+    border-radius: 6px;
+    box-shadow: 0 0 60px rgba(55, 245, 232, 0.12), 0 0 120px rgba(255, 61, 240, 0.08);
+    cursor: crosshair;
+  }
+  #help {
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: #8a84b3;
+    text-align: center;
+    line-height: 1.5;
+  }
+  #help b { color: #b9b3e6; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="640"></canvas>
+</div>
+<div id="help">
+  <b>WASD / arrows</b> fly &nbsp;·&nbsp; <b>SPACE / click</b> dash through mines &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute<br>
+  Collect lumen orbs, chain the combo, risk the surge orb near the mines — and never touch a mine.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
